@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Red+Hat+Mono:wght@400;500;600&family=Sora:wght@600;700&display=swap');
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #00288E;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #1E40AF;
+  --color-on-primary-container: #FFFFFF;
+
+  --color-secondary: #A73A00;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #FFEDE7;
+  --color-on-secondary-container: #5A1C00;
+
+  --color-whatsapp: #15803D;
+  --color-on-whatsapp: #FFFFFF;
+  --color-whatsapp-container: #DCFCE7;
+  --color-on-whatsapp-container: #14532D;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+
+  --color-background: #F8F9FF;
+  --color-on-background: #0B1C30;
+  --color-surface: #F8F9FF;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #EFF4FF;
+  --color-surface-container: #E5EEFF;
+  --color-surface-container-high: #DCE9FF;
+  --color-on-surface: #0B1C30;
+  --color-on-surface-variant: #444653;
+  --color-outline: #757684;
+  --color-outline-variant: #C4C5D5;
+
+  --font-headline: "Sora", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

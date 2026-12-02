@@ -1,0 +1,6 @@
+{
+  "name": "DSK Kitchen Solutions",
+  "description": "Authorised dealer of Pradeep Stainless Kitchen commercial HORECA cookware, induction systems, PUF milk boilers, and filter coffee brewers across 12 Tamil Nadu districts from Salem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

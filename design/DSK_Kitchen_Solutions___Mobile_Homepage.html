@@ -1,0 +1,427 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DSK Kitchen Solutions — Mobile B2B Homepage</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7122ce2e8198e412===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#00288E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#1E40AF',
+        'on-primary-container': '#FFFFFF',
+        'secondary': '#A73A00',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEDE7',
+        'on-secondary-container': '#5A1C00',
+        'whatsapp': '#15803D',
+        'on-whatsapp': '#FFFFFF',
+        'whatsapp-container': '#DCFCE7',
+        'on-whatsapp-container': '#14532D',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'background': '#F8F9FF',
+        'on-background': '#0B1C30',
+        'surface': '#F8F9FF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF4FF',
+        'surface-container': '#E5EEFF',
+        'surface-container-high': '#DCE9FF',
+        'on-surface': '#0B1C30',
+        'on-surface-variant': '#444653',
+        'outline': '#757684',
+        'outline-variant': '#C4C5D5',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;family=Sora:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen pb-20">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-primary text-on-primary py-1.5 px-4 flex items-center justify-between gap-2">
+    <span data-design-text-token="label-sm" class="font-label text-label-sm">Pradeep Authorised · Salem</span>
+    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">12 TN Districts</span>
+  </div>
+
+  <!-- Sticky Mobile Header -->
+  <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant/40 px-4 py-3 flex items-center justify-between gap-3">
+    <div class="flex items-center gap-2.5">
+      <div class="w-9 h-9 rounded-md bg-primary text-on-primary flex items-center justify-center shrink-0">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">kitchen</span>
+      </div>
+      <div class="flex flex-col">
+        <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">DSK Kitchen</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Meyyanur, Salem</span>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-2">
+      <a href="tel:+918939939988" aria-label="Call DSK Enterprises" class="w-9 h-9 rounded-md bg-surface-container-low text-primary flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+      </a>
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open menu" onclick="document.getElementById(&#39;mobile-nav&#39;).classList.toggle(&#39;hidden&#39;)" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-surface-container-low text-on-surface">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Collapsible Mobile Nav -->
+  <nav id="mobile-nav" aria-label="Mobile navigation" class="hidden bg-surface-container-lowest border-b border-outline-variant/40 px-4 py-3 flex flex-col gap-2">
+    <a href="#m-equipment" class="py-2 font-label text-label-lg text-on-surface"><span data-design-text-token="label-lg">Equipment Range</span></a>
+    <a href="#m-industries" class="py-2 font-label text-label-lg text-on-surface-variant"><span data-design-text-token="label-lg">Industry Setups</span></a>
+    <a href="#m-showroom" class="py-2 font-label text-label-lg text-on-surface-variant"><span data-design-text-token="label-lg">Salem Showroom &amp; 12 Districts</span></a>
+  </nav>
+
+  <main>
+    <!-- Mobile Hero Bento -->
+    <section class="p-4 flex flex-col gap-4">
+      <div class="bg-surface-container-lowest rounded-lg p-5 shadow-sm flex flex-col gap-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <!-- COMPONENT: badge-success -->
+          <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-whatsapp-container text-on-whatsapp-container font-label text-label-sm">
+            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">verified</span>
+            <span data-design-text-token="label-sm">Pradeep Authorised</span>
+          </span>
+          <span data-design-text-token="mono-sm" class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-mono text-mono-sm">SS 304</span>
+        </div>
+
+        <h1 data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-on-surface text-balance">
+          Commercial Kitchen Equipment for Indian HORECA
+        </h1>
+
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+          Pradeep stainless steel cookware, induction ranges, and PUF milk boilers supplied across 12 Tamil Nadu districts from Salem.
+        </p>
+
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCXs85DKyKI8rdjXvfkKpJ-Ro4TjLfOylK1VGxG7eGe72BAFGfacUJDK3SkKd5nSbxt5exGVPnd0C2OiB8tY6tY4guefA_i2TKrm_KTg_GhUN4D2Kqx3TB00bqtcEsBxZpkem4_zy1z5NsFKJw5lrW-bYNkbDv5hlFRrGFHPCv543Su6RXxMv0y7AW-typ-ZgWW_wFAK_HjHztqnS1KhhdbY4p-R3V-ppZpYIOfu8IPaFUFvcvg-pJPHZbmLa7Ey3NW" alt="Commercial SS 304 stainless steel kitchen setup" class="w-full h-44 object-cover rounded-md" data-stitch-original-src="16f48c994f3f8f76===../../images/hero_commercial_kitchen.jpg">
+
+        <div class="flex flex-col gap-2.5">
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="openMobileQuote(&#39;New Kitchen Setup&#39;)" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-md bg-whatsapp text-on-whatsapp">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Request WhatsApp Quote</span>
+          </button>
+          <a href="#m-equipment" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-md bg-surface-container-low text-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Browse Equipment</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-2 pt-4 border-t border-outline-variant/40 text-center">
+          <div>
+            <div data-design-text-token="title-lg" class="font-headline text-title-lg text-primary tabular-nums">12</div>
+            <div data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Districts</div>
+          </div>
+          <div>
+            <div data-design-text-token="title-lg" class="font-headline text-title-lg text-primary tabular-nums">100%</div>
+            <div data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Genuine</div>
+          </div>
+          <div>
+            <div data-design-text-token="title-lg" class="font-headline text-title-lg text-primary tabular-nums">500+</div>
+            <div data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Kitchens</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Milk Boiler Spotlight -->
+      <div class="bg-surface-container-low rounded-lg p-4 flex items-center gap-4">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDuVktdj7IH41MiFzcq3VHxyFBlS-VBo0sPeMPdkQJxJDvlPfibdofd4YyogNRvQak1iM3YMf_d75PuY6x0Po8J9oBk6ufMTKxkRcEqn1RfUPlVTRJlvvNv69CN3B-iFiL10QDCMMEb0A0FtFt9vtLNaz4NY0YsqwyL5-N6GQ84hi31ZgYw4xwHKx6MXTNMbymdCR6RateNibvpCK4gjdmU7eyF23OXIXCHu59k3MThhotVDMO27uic2wGsIwS8" alt="Pradeep PUF Insulated Milk Boiler" class="w-24 h-20 object-cover rounded-md shrink-0" data-stitch-original-src="838fdfe3fd8a8432===../../images/product_milk_boiler.jpg">
+        <div class="flex flex-col gap-1">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary">Best Seller · 5L–30L</span>
+          <h2 data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">PUF Insulated Milk Boiler</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">6+ hrs heat retention, zero burning.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mobile Equipment Catalogue -->
+    <section id="m-equipment" class="py-8 px-4 bg-surface-container-low flex flex-col gap-5">
+      <div class="flex flex-col gap-1">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase">Pradeep Range</span>
+        <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">Equipment Categories</h2>
+      </div>
+
+      <!-- Scrollable Filter Chips -->
+      <div role="tablist" aria-label="Equipment categories" class="flex items-center gap-2 overflow-x-auto pb-1">
+        <button role="tab" aria-selected="true" onclick="filterMobileEquip(&#39;all&#39;, this)" class="m-tab shrink-0 px-4 py-2 rounded-full bg-primary text-on-primary">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">All (6)</span>
+        </button>
+        <button role="tab" aria-selected="false" onclick="filterMobileEquip(&#39;cooking&#39;, this)" class="m-tab shrink-0 px-4 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Cooking</span>
+        </button>
+        <button role="tab" aria-selected="false" onclick="filterMobileEquip(&#39;beverage&#39;, this)" class="m-tab shrink-0 px-4 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Boilers &amp; Tea</span>
+        </button>
+        <button role="tab" aria-selected="false" onclick="filterMobileEquip(&#39;cookware&#39;, this)" class="m-tab shrink-0 px-4 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Cookware</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col gap-4">
+        <article data-category="cooking" class="m-card bg-surface-container-lowest rounded-lg p-4 shadow-sm flex flex-col gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDvndS0KEXN5tgGso12Kplqjv7-RJGprS5lkRsj2updde8tehTRSVXBTqXmJguJLnm-ZK2Lgr6W5gkU0TxjUbSqs8x2IZs05aufj7rAbLompj4xtFtKw8BDIV2yx_QymX1LMc8ON3iWO3hMLVO3ag2nmbPER3Tca0Upxw0IvOx0nVljEiTRc24oYPHmWc4C1iFw5qPLabXF6wvWHVkMYRQKL8drIsiNbj7VXzFDvnMTBiy6K3RuLkJZml1ZRLPG924" alt="Induction Cooking Systems" class="w-full h-40 object-cover rounded-md" data-stitch-original-src="054ae135fd33187d===../../images/product_induction_wok.jpg">
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">85–90% Efficiency</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary">3.5kW / 5kW</span>
+          </div>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Induction Cooking Systems</h3>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Tabletop woks &amp; 3-phase bulk induction cauldrons.</p>
+          <button type="button" onclick="openMobileQuote(&#39;Induction Cooking Systems&#39;)" class="pt-3 border-t border-outline-variant/40 flex items-center justify-between text-whatsapp font-label text-label-lg">
+            <span data-design-text-token="label-lg">Enquire on WhatsApp</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </button>
+        </article>
+
+        <article data-category="beverage" class="m-card bg-surface-container-lowest rounded-lg p-4 shadow-sm flex flex-col gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDuVktdj7IH41MiFzcq3VHxyFBlS-VBo0sPeMPdkQJxJDvlPfibdofd4YyogNRvQak1iM3YMf_d75PuY6x0Po8J9oBk6ufMTKxkRcEqn1RfUPlVTRJlvvNv69CN3B-iFiL10QDCMMEb0A0FtFt9vtLNaz4NY0YsqwyL5-N6GQ84hi31ZgYw4xwHKx6MXTNMbymdCR6RateNibvpCK4gjdmU7eyF23OXIXCHu59k3MThhotVDMO27uic2wGsIwS8" alt="Milk &amp; Water Boilers" class="w-full h-40 object-cover rounded-md" data-stitch-original-src="838fdfe3fd8a8432===../../images/product_milk_boiler.jpg">
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">Best Seller</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary">5L – 30L</span>
+          </div>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Milk &amp; Water Boilers</h3>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">PUF double-wall insulation, dual food-grade taps.</p>
+          <button type="button" onclick="openMobileQuote(&#39;Milk &amp; Water Boilers&#39;)" class="pt-3 border-t border-outline-variant/40 flex items-center justify-between text-whatsapp font-label text-label-lg">
+            <span data-design-text-token="label-lg">Enquire on WhatsApp</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </button>
+        </article>
+
+        <article data-category="beverage" class="m-card bg-surface-container-lowest rounded-lg p-4 shadow-sm flex flex-col gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBn2wN9MaxrtM662PQp-YhvVqFyoxGp-qLVgXHcrfj64cFzlaFVH5cJ7N_nM-BN5mVWqWfNmK4jk9vLJ86C7BO6_FPM3TKs1Jn2GQXGEBUeOZexUN5FLQ1ml91y_tG16atVjYc2CzrKO5XccTfL7S5NjHQ6_8KPn6Xz4WsBlWCZcTh_NcVEkaW0aTyRieQPMxn6VwnWsacGMzI45b8-RJvwe07JdMyAgF6u0hz09PMS2iX1wXipPIeLA0IRUIrFZOk" alt="Tea &amp; Coffee Brewers" class="w-full h-40 object-cover rounded-md" data-stitch-original-src="9039fb4c6c2c3bd6===../../images/product_filter_coffee.jpg">
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-full bg-surface-container text-primary font-label text-label-sm">HORECA Standard</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary">5L – 15L</span>
+          </div>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Tea &amp; Coffee Brewers</h3>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">South Indian filter coffee decoction systems &amp; tea brewers.</p>
+          <button type="button" onclick="openMobileQuote(&#39;Tea &amp; Coffee Brewers&#39;)" class="pt-3 border-t border-outline-variant/40 flex items-center justify-between text-whatsapp font-label text-label-lg">
+            <span data-design-text-token="label-lg">Enquire on WhatsApp</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </button>
+        </article>
+
+        <article data-category="cooking" class="m-card bg-surface-container-lowest rounded-lg p-4 shadow-sm flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-full bg-surface-container text-primary font-label text-label-sm">Heavy Duty</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary">SS 304</span>
+          </div>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Commercial Kitchen Equipment</h3>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Work tables, sinks, bain-marie warmers &amp; electric fryers.</p>
+          <button type="button" onclick="openMobileQuote(&#39;Commercial Kitchen Equipment&#39;)" class="pt-3 border-t border-outline-variant/40 flex items-center justify-between text-whatsapp font-label text-label-lg">
+            <span data-design-text-token="label-lg">Enquire on WhatsApp</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </button>
+        </article>
+
+        <article data-category="cookware" class="m-card bg-surface-container-lowest rounded-lg p-4 shadow-sm flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-full bg-whatsapp-container text-on-whatsapp-container font-label text-label-sm">NSF Certified</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary">3.5L – 170L</span>
+          </div>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">SS Cookware &amp; Hotpots</h3>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Triply casseroles, 50L–170L stock pots &amp; thermal hotpots.</p>
+          <button type="button" onclick="openMobileQuote(&#39;SS Cookware &amp; Hotpots&#39;)" class="pt-3 border-t border-outline-variant/40 flex items-center justify-between text-whatsapp font-label text-label-lg">
+            <span data-design-text-token="label-lg">Enquire on WhatsApp</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </button>
+        </article>
+
+        <article data-category="cookware" class="m-card bg-surface-container-lowest rounded-lg p-4 shadow-sm flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-full bg-surface-container text-primary font-label text-label-sm">Custom Fit</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary">GN 1/1 · 1/2</span>
+          </div>
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Infrastructure &amp; Chafers</h3>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">SS storage racks, GN pans, trolleys &amp; copper PVD chafers.</p>
+          <button type="button" onclick="openMobileQuote(&#39;Infrastructure &amp; Chafers&#39;)" class="pt-3 border-t border-outline-variant/40 flex items-center justify-between text-whatsapp font-label text-label-lg">
+            <span data-design-text-token="label-lg">Enquire on WhatsApp</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Mobile Industry Setups -->
+    <section id="m-industries" class="py-8 px-4 bg-surface flex flex-col gap-4">
+      <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">Built for Your Kitchen</h2>
+      <div class="flex flex-col gap-3">
+        <a href="#m-showroom" class="bg-surface-container-low rounded-lg p-4 flex items-center justify-between gap-3">
+          <div>
+            <div data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Restaurants &amp; Cafés</div>
+            <div data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Filter brewers, induction woks &amp; bain-maries</div>
+          </div>
+          <span class="material-symbols-outlined text-primary" aria-hidden="true">arrow_outward</span>
+        </a>
+        <a href="#m-showroom" class="bg-surface-container-low rounded-lg p-4 flex items-center justify-between gap-3">
+          <div>
+            <div data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Catering &amp; Mandapams</div>
+            <div data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">170L triply cookware &amp; copper buffet chafers</div>
+          </div>
+          <span class="material-symbols-outlined text-primary" aria-hidden="true">arrow_outward</span>
+        </a>
+        <a href="#m-showroom" class="bg-surface-container-low rounded-lg p-4 flex items-center justify-between gap-3">
+          <div>
+            <div data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Cloud Kitchens &amp; QSR</div>
+            <div data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Compact electric fryers &amp; 3.5kW induction</div>
+          </div>
+          <span class="material-symbols-outlined text-primary" aria-hidden="true">arrow_outward</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Mobile Showroom & 12 Districts -->
+    <section id="m-showroom" class="py-8 px-4 bg-surface-container-low flex flex-col gap-4">
+      <div class="bg-surface-container-lowest rounded-lg p-5 shadow-sm flex flex-col gap-3">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDsL5FSMY3L-MJggUzQjmIYpiA_S-paDvKLA0E2InE-DCKy0pu_zR8URZEi2x-lv2eIyGHZPZnfI-zCxjtEf14yH_mLwUIyI2d_gX4CK2CWR3RgqX9aIdXmajyDGjV18XUueB1r3azTKt3-Ui1e3RkC6FTiWY1LFHiIHV7kUWn7wYPtrlkpYPbUkeuoDR8Bxbwq-nCSDqi7Jgj3HMKGMVBpV2dTOc0avsCsaNYoMsvhqeV7QjRwyRmEdA" alt="Salem Display Showroom" class="w-full h-40 object-cover rounded-md" data-stitch-original-src="c32c2a4a44a8764a===../../images/salem_showroom.jpg">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-whatsapp uppercase">Salem Display Showroom</span>
+        <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Meyyanur Junction Main Road</h2>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+          Ground floor, 116/28/3, Meyyanur, Salem – 636004 · Mon–Sat: 9:30 AM – 7:30 PM
+        </p>
+        <div class="flex flex-wrap gap-2 pt-2">
+          <span data-design-text-token="label-sm" class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label text-label-sm">Salem</span>
+          <span data-design-text-token="label-sm" class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label text-label-sm">Hosur</span>
+          <span data-design-text-token="label-sm" class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label text-label-sm">Erode</span>
+          <span data-design-text-token="label-sm" class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label text-label-sm">Trichy</span>
+          <span data-design-text-token="label-sm" class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label text-label-sm">+8 TN Districts</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mobile Footer -->
+  <footer class="bg-on-surface text-surface py-8 px-4 flex flex-col gap-3">
+    <div data-design-text-token="title-md" class="font-headline text-title-md">DSK Kitchen Solutions</div>
+    <div data-design-text-token="mono-sm" class="font-mono text-mono-sm opacity-90 tabular-nums">+91 89399 39988 · 089399 39988</div>
+    <div data-design-text-token="body-sm" class="font-body text-body-sm opacity-80">dskenterprises.salem@gmail.com</div>
+    <div data-design-text-token="label-sm" class="font-label text-label-sm opacity-70 pt-2">© 2026 DSK Enterprises · Pradeep Authorised Dealer</div>
+  </footer>
+
+  <!-- Sticky Bottom WhatsApp Bar -->
+  <div class="fixed bottom-0 inset-x-0 z-40 bg-surface-container-lowest border-t border-outline-variant/40 p-3 flex items-center gap-3">
+    <a href="tel:+918939939988" class="px-4 py-3 rounded-md bg-surface-container-low text-primary font-label text-label-lg inline-flex items-center gap-1.5">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+      <span data-design-text-token="label-lg">Call</span>
+    </a>
+    <button type="button" onclick="openMobileQuote(&#39;Quick WhatsApp Quote&#39;)" class="flex-1 py-3 px-4 rounded-md bg-whatsapp text-on-whatsapp font-label text-label-lg inline-flex items-center justify-center gap-2">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+      <span data-design-text-token="label-lg">WhatsApp Quote</span>
+    </button>
+  </div>
+
+  <!-- Mobile Quote Sheet -->
+  <div id="m-quote-modal" class="hidden fixed inset-0 z-50 bg-on-surface/50 flex items-end justify-center" role="dialog" aria-modal="true">
+    <div class="bg-surface-container-lowest rounded-t-xl p-5 w-full flex flex-col gap-4">
+      <div class="flex items-center justify-between">
+        <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">WhatsApp Quote</h3>
+        <button type="button" onclick="closeMobileQuote()" aria-label="Close" class="w-8 h-8 rounded-md bg-surface-container-low flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+        Item: <strong id="m-quote-topic" class="text-primary">General Enquiry</strong>
+      </p>
+      <input type="text" placeholder="Your Business / Hotel Name" class="rounded-md border-outline-variant bg-surface text-body-sm">
+      <button type="button" onclick="closeMobileQuote()" class="w-full py-3 rounded-md bg-whatsapp text-on-whatsapp font-label text-label-lg">
+        <span data-design-text-token="label-lg">Send on WhatsApp</span>
+      </button>
+    </div>
+  </div>
+
+  <script>
+    function filterMobileEquip(category, btn) {
+      document.querySelectorAll('.m-tab').forEach(t => {
+        t.setAttribute('aria-selected', 'false');
+        t.classList.remove('bg-primary', 'text-on-primary');
+        t.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+      });
+      btn.setAttribute('aria-selected', 'true');
+      btn.classList.add('bg-primary', 'text-on-primary');
+      btn.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+
+      document.querySelectorAll('.m-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    function openMobileQuote(topic) {
+      document.getElementById('m-quote-topic').textContent = topic;
+      document.getElementById('m-quote-modal').classList.remove('hidden');
+    }
+
+    function closeMobileQuote() {
+      document.getElementById('m-quote-modal').classList.add('hidden');
+    }
+  </script>
+
+
+</body></html>
